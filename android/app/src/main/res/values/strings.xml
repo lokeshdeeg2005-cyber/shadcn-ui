@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Tution Classes</string>
+    <string name="title_activity_main">Tution Classes</string>
+    <string name="package_name">com.lokeshbansal.learnifyx</string>
+    <string name="custom_url_scheme">com.lokeshbansal.learnifyx</string>
+</resources>
